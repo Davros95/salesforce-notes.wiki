@@ -29,7 +29,7 @@
   - Si possono testare i path immediati e quelli programmati, ma non gli asincroni; non si può simulare la cancellazione di un record
 - `$Record` e `$Record__Prior` sono variabili globali che contengono i valori correnti e antecedenti alla modifica di un record
 Note varie
-- LISTA OPZIONI DEBUG
+- *LISTA OPZIONI DEBUG*
 - Il Default Workflow User è quello cui vengono assegnate le modifiche dovute alle azioni degli Scheduled Paths, se l’utente che li ha avviati non è più attivo. Si modifica in Process Automation Settings e non può essere disattivato.
 - ⚠️ Uno Scheduled Path gira nel contesto di sistema, ignorando i permessi dell’utente che ha attivato il flow
 - Nel Flow Trigger Explorer si possono verificare quali tra i percorsi Fast Field Update, Related Records and Actions, ed Asincroni sono interessati dalle operazioni di creazione/modifica dei record, oggetto per oggetto, e stabilire la sequenza di esecuzione per quelli concorrenti non Asincroni
